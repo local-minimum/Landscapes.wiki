@@ -28,6 +28,16 @@ Settlements keep track of time (more or less accurate)
 - Sea-Queen, you can't sink this one, but you are still sailing
 - Steamer, you don't need to care about the wind that much.
 
-## Cartography and other
+## Cartography, navigation and other
+Placement and rotation of coast and placement of settlements is done by player.
+
 - Sextant (you know the latitude during cloud free nights)
-- 
+- Compass (where's north)
+- Wind funnel (see direction and some indication of relative speed)
+- Mechanical wind direction and magnitude instrument (better and longer range for relative speed)
+- Current measurements ??
+- Cartographer (no need to have any instrument to figure our where you are, map is constructed by fog of war principles and correct)
+
+## Trade
+- Merchant (You don't need to bother with managing buying and selling)
+- Entrepreneur (You don't have to send messages home about how to set up trade routes to grow your wealth)
